@@ -1,27 +1,30 @@
 # MeloRoam official website
 
-A responsive static landing page for MeloRoam, a personal offline music player for iPhone. No build step, runtime dependencies, remote fonts, advertising or analytics.
+Static, responsive HTML/CSS/JS website for the private iPhone music player. No framework, build step, CDN fonts, analytics, ads or remote images.
 
 ## Preview
-```sh
-python3 -m http.server 8080
-```
-Open http://localhost:8080.
 
-## Before launch
-- Set the verified App Store product URL in `config.js`. Until then, the download button opens a Coming soon dialog. No Android release is advertised.
-- The landing page uses illustrative CSS album art and UI previews, not actual screenshots. Replace with final screenshots if desired.
-- Confirm the release implements the advertised one-time Pro unlock and has no ads or subscriptions.
-- The privacy policy covers the optional Deezer/TheAudioDB artist lookup still present in the upstream app. If it is removed as planned, remove that paragraph and verify no network requests remain; if retained, verify commercial API permissions, actual data flow and store privacy disclosures before launch.
-- Review policies against the shipping app, hosting provider, distribution regions and applicable consumer law. The operator and support email match the existing BetweenHugs website.
-- Retain the app's upstream MIT license and notices; this site does not replace in-app notices.
+Run `python3 -m http.server 8080` in this repository and visit http://localhost:8080. Or open index.html directly.
 
 ## Deploy
-Publish the root folder with GitHub Pages (Settings → Pages → Deploy from a branch → main / root), or another static host. No build command is needed. All internal paths are relative and work under a repository subpath.
+
+GitHub Pages: Settings → Pages → Deploy from a branch → main / (root). Alternatively use any static host. All internal links are relative and work under a project-site subpath.
+
+## Before release
+
+- Set the actual App Store listing URL in config.js; until then the button shows Coming soon. Do not invent an App Store ID.
+- Replace the clearly labelled illustrative CSS phone previews with final screenshots after the app redesign is complete. The artwork is original CSS geometry, not real album covers. The icon is reused from the MeloRoam app repository.
+- Review privacy.html against the exact shipped app. As of Dec 7, 2026 the app repo still has optional Deezer/TheAudioDB artist lookups. The policy describes versions with and without them; remove the lookup paragraphs and provider links once the released app removes that functionality. Verify provider rights if any lookup remains.
+- Verify StoreKit non-consumable Pro purchase and restore/refund behavior matches terms.html, and the actual store privacy disclosure matches the app. No invented price or system minimum is shown on the website.
+- Review applicable consumer, privacy and seller-disclosure rules for selected markets. Operator and email retained from BetweenHugs. No inherited Europe exclusion or 16+ gate is assumed for this unrelated offline player.
 
 ## Pages
-- index.html: landing page
-- privacy.html: Privacy Policy
-- terms.html: User Agreement / Terms of Service
-- support.html: support and local data removal instructions
-- styles.css, config.js, script.js: shared site assets
+
+- index.html — product landing page
+- privacy.html — Privacy Policy (effective December 7, 2026)
+- terms.html — Terms of Service (effective December 7, 2026)
+- styles.css — shared responsive styles
+- config.js / script.js — download link and fallback
+- assets/icon.svg — current app icon
+
+Support: caohongjun666@gmail.com
