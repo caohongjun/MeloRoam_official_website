@@ -21,7 +21,7 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main / (root). Alt
 ## Pages
 
 - index.html — product landing page
-- privacy.html — Privacy Policy (effective December 7, 2026)
+- privacy.html — Privacy Policy (effective December 20, 2026)
 - terms.html — Terms of Service (effective December 7, 2026)
 - styles.css — shared responsive styles
 - config.js / script.js — download link and fallback
