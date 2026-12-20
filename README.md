@@ -18,6 +18,12 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main / (root). Alt
 - Verify StoreKit non-consumable Pro purchase and restore/refund behavior matches terms.html, and the actual store privacy disclosure matches the app. No invented price or system minimum is shown on the website.
 - Review applicable consumer, privacy and seller-disclosure rules for selected markets. Operator and email retained from BetweenHugs. No inherited Europe exclusion or 16+ gate is assumed for this unrelated offline player.
 
+## Google Drive OAuth scope justification
+
+Scope `https://www.googleapis.com/auth/drive.readonly` · [Privacy policy](https://caohongjun.github.io/MeloRoam_official_website/privacy.html#google-drive) · [Google Drive scope reference](https://developers.google.com/workspace/drive/api/guides/api-specific-auth)
+
+MeloRoam is an offline music player for iPhone. When users connect Google Drive, they can browse nested artist and album folders, select tracks across folders and import them in one batch. The app uses drive.readonly to list each folder the user opens, filter entries on the device and download only the selected audio files. With drive.file, users can share existing files through Google Picker, but MeloRoam cannot list folders and tracks that have not yet been shared with it. Its built-in browser needs those listings before users can choose tracks. Metadata-only access would not allow downloads. MeloRoam reads the account display name and email address to identify the connected account. Tokens and account details stay in the iOS Keychain. Audio goes directly from Drive to the iPhone. MeloRoam never modifies, deletes or shares files in Drive.
+
 ## Pages
 
 - index.html — product landing page
